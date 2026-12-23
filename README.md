@@ -20,7 +20,7 @@ Advanced python instagram account creator deliver accounts ready for using with 
 - Configurable concurrency
 - Account export (TXT / JSON / CSV)
 - Advanced logging system
-- SQLite / PostgreSQL database
+
 
   # TELEGRAM
   https://t.me/johnreal01
